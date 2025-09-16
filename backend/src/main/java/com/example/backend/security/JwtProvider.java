@@ -28,7 +28,7 @@ public class JwtProvider {
             jwtSecret += "0123456789012345678901234567890123456789012345678901234567890123";
         }
         key = Keys.hmacShaKeyFor(jwtSecret.getBytes(StandardCharsets.UTF_8));
-        System.out.println("JWT Secret Key initialized. Length: " + jwtSecret.length());
+        System.out.println("JWT Secret Key initialized. Length: " + jwtSecret.length()); // check JWT Secret key
     }
 
     public String generateToken(org.springframework.security.core.Authentication authentication) {
